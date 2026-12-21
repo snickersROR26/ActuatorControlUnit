@@ -69,7 +69,7 @@ void loop() {
     do {
       display.setFont(u8g2_font_10x20_tf);
       display.setCursor(8, 28);
-      display.print("Count: ");
+      display.print("Angle: ");
       display.print(menu);
     } while (display.nextPage());
   }
